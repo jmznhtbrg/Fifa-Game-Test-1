@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "paketobuildpacks/builder-jammy-base"
+  },
+  "deploy": {
+    "startCommand": "python higher_or_lower_Fifa/run.py"
+  }
+}
+

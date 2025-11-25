@@ -1,0 +1,7 @@
+CorrelationId: dc13a91b-6b1d-4e9e-9902-7885f35421dd
+UTC DateTime: 11/25/2025 19:16:05
+
+The following files/folders have not been downloaded
+0. higher_or_lower_Fifa/app/static/no_image.png
+1. higher_or_lower_Fifa/app/app.py
+2. higher_or_lower_Fifa/app/requirements.txt
